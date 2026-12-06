@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.infinitynous.com/sitemap.xml
+Sitemap: https://www.infinitynous.com/wissen/handwerk/sitemap.xml
+Sitemap: https://www.infinitynous.com/wissen/selbststaendig/sitemap.xml
