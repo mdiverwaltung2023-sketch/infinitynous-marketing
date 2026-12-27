@@ -1,4 +1,10 @@
 {
+  "redirects": [
+    { "source": "/sign-up", "destination": "https://app.infinitynous.com/sign-up", "permanent": false },
+    { "source": "/signup", "destination": "https://app.infinitynous.com/sign-up", "permanent": false },
+    { "source": "/registrieren", "destination": "https://app.infinitynous.com/sign-up", "permanent": false },
+    { "source": "/login", "destination": "https://app.infinitynous.com/login", "permanent": false }
+  ],
   "rewrites": [
     { "source": "/api/contact", "destination": "https://api.infinitynous.com/contact" },
     { "source": "/pricing", "destination": "/index.html" },
