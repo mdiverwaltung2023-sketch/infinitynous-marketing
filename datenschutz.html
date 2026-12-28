@@ -139,12 +139,21 @@ footer .wrap{display:flex; flex-wrap:wrap; gap:14px; justify-content:space-betwe
     <p><strong>Google-Integration:</strong> Wenn Sie Gmail oder Google Drive verbinden, greifen wir ausschließlich mit Ihrer ausdrücklichen Einwilligung über die offizielle Google-Schnittstelle auf die von Ihnen freigegebenen Inhalte zu, um Rechnungen und Belege auszulesen. Sie können die Verbindung jederzeit in Ihrem Google-Konto widerrufen. Die Verwendung der Daten erfolgt im Einklang mit der Google API Services User Data Policy einschließlich der Limited-Use-Anforderungen.</p>
     <p><strong>Automatisierte Belegerkennung:</strong> Zur Auswertung hochgeladener oder abgerufener Dokumente setzen wir Sprachmodelle ein. Dabei werden Dokumenteninhalte an den jeweiligen Anbieter übermittelt und dort ausschließlich weisungsgebunden verarbeitet; eine Nutzung zu Trainingszwecken findet nicht statt.</p>
     <p><strong>Export an Dritte:</strong> Eine Übermittlung an sevDesk oder als DATEV-Export erfolgt nur, wenn Sie diese Funktion aktiv nutzen.</p>
-    <p class="small">Hinweis: Die konkreten Auftragsverarbeiter und Verarbeitungszwecke der Anwendung sind vor Aufnahme des produktiven Betriebs zu ergänzen.</p>
+    <p><strong>Dienstleister der Anwendung:</strong> Für den Betrieb setzen wir folgende Anbieter ein. Sie erhalten nur die Daten, die sie für ihre Aufgabe brauchen:</p>
+    <ul>
+      <li>Railway (Server und Datenbank der Anwendung)</li>
+      <li>Vercel (Auslieferung der Benutzeroberfläche)</li>
+      <li>Clerk (Registrierung und Anmeldung)</li>
+      <li>OpenAI und Anthropic (Auslesen und Zuordnen von Belegen mit KI)</li>
+      <li>Cloudflare (Empfang weitergeleiteter Belege per E-Mail)</li>
+      <li>Stripe (Zahlung kostenpflichtiger Tarife)</li>
+    </ul>
+    <p>Diese Anbieter haben ihren Sitz in den USA oder verarbeiten Daten auch dort. Grundlage der Übermittlung sind die Standardvertragsklauseln der EU-Kommission oder die Zertifizierung des Anbieters nach dem EU-US Data Privacy Framework.</p>
   </section>
 
   <section>
     <h2>8 · Speicherdauer</h2>
-    <p>Wir verarbeiten personenbezogene Daten nur so lange, wie es für die genannten Zwecke erforderlich ist. Server-Logfiles werden nach spätestens 30 Tagen gelöscht. Darüber hinaus bewahren wir Daten auf, soweit handels- oder steuerrechtliche Aufbewahrungsfristen dies verlangen (in der Regel sechs bzw. zehn Jahre).</p>
+    <p>Wir verarbeiten personenbezogene Daten nur so lange, wie es für die genannten Zwecke erforderlich ist. Server-Logfiles werden nach spätestens 30 Tagen gelöscht. Darüber hinaus bewahren wir Daten auf, soweit handels- oder steuerrechtliche Aufbewahrungsfristen dies verlangen (in der Regel sechs, acht oder zehn Jahre).</p>
   </section>
 
   <section>
